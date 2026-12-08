@@ -277,6 +277,80 @@ span.highlight {
 
 
 /* -------------------------------------------------------------------------- */
+/* CritiqueWheel card (Waymo-inspired teal/blue palette)                       */
+/* -------------------------------------------------------------------------- */
+
+.cw-card {
+  width: 200px;
+  margin: 0 auto;
+  text-align: left;
+  background: #fff;
+  border: 1px solid #a6e6f0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(5, 131, 255, .10);
+}
+.cw-card::before {
+  content: "";
+  display: block;
+  height: 4px;
+  background: linear-gradient(90deg, #00EBA7, #0583FF);
+}
+.cw-head { padding: .45rem .55rem .35rem; }
+.cw-head .m {
+  font-weight: 700;
+  font-size: .8rem;
+  letter-spacing: -.2px;
+  background: linear-gradient(90deg, #00EBA7, #0583FF);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.cw-head .s {
+  display: block;
+  font-size: .62rem;
+  color: #666;
+  margin-top: 2px;
+  line-height: 1.3;
+}
+.cw-stage {
+  background: #f3fbfa;
+  border-top: 1px solid #dff3f2;
+  border-bottom: 1px solid #dff3f2;
+}
+.cw-stage img { display: block; width: 100%; height: auto; }
+.cw-foot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: .4rem .3rem .5rem;
+  font-size: .54rem;
+  white-space: nowrap;
+}
+.cw-step {
+  padding: 1px 4px;
+  border-radius: 999px;
+  background: rgba(0, 235, 167, .16);
+  color: #00895f;
+  font-weight: 600;
+}
+.cw-step:nth-of-type(3) { background: rgba(2, 200, 196, .15); color: #018a87; }
+.cw-step:nth-of-type(5) { background: rgba(4, 166, 226, .14); color: #0377a6; }
+.cw-step:nth-of-type(7) { background: rgba(5, 131, 255, .13); color: #0566c7; }
+.cw-arr { color: #9ab; }
+.cw-loop {
+  margin-left: 2px;
+  font-size: .85rem;
+  line-height: 1;
+  color: #0583FF;
+  display: inline-block;
+  animation: cw-spin 6s linear infinite;
+}
+@keyframes cw-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .cw-loop { animation: none; } }
+
+/* -------------------------------------------------------------------------- */
 /* Conference / venue badges */
 /* -------------------------------------------------------------------------- */
 

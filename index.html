@@ -43,7 +43,33 @@
 
 
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-			<heading style="padding:20px">Select Publications</heading>
+			<heading style="padding:20px">Research</heading>
+
+		  <tr>
+            <td style="padding:20px;width:30%;vertical-align:middle">
+			<div class="cw-card">
+              <div class="cw-head"><span class="m">CritiqueWheel</span></div>
+              <div class="cw-stage"><img src="images/critiquewheel_hero.svg" alt="CritiqueWheel overview"></div>
+              <div class="cw-foot">
+                <span class="cw-step">mine</span><span class="cw-arr">&rarr;</span><span class="cw-step">critique</span><span class="cw-arr">&rarr;</span><span class="cw-step">correct</span><span class="cw-arr">&rarr;</span><span class="cw-step">distill</span><span class="cw-loop" title="repeat">&#8635;</span>
+              </div>
+            </div>
+			</td>
+            <td style="padding:20px;width:70%;vertical-align:top">
+              <a href="https://arxiv.org/abs/2612.02720">
+			  			<papertitle>Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving</papertitle>
+			  </a>
+              <br>
+              <b>Milan Ganai</b>, <a href="https://bebark.github.io/">Brett Barkley</a>, <a href="https://www.cs.cornell.edu/~katieluo/">Katie Luo</a>, <a href="https://www.linkedin.com/in/dragomiranguelov">Dragomir Anguelov</a>, <a href="https://www.linkedin.com/in/mingxing-tan-2724551b">Mingxing Tan</a>, <a href="https://www.linkedin.com/in/pnikdel">Payam Nikdel</a>, <a href="https://kayburns.github.io/">Kaylee Burns</a>
+              <br>
+              <a href="https://arxiv.org/abs/2612.02720">arxiv</a>
+			  <p></p>
+              <p>
+			  While expert trajectories provide a target for imitation, they offer limited guidance on how driving VLAs should correct their own failures. Our method, CritiqueWheel, enables driving VLAs to learn from their mistakes through iterative cycles of critique-driven self-improvement. In each cycle, a VLM critic generates ground-truth-informed textual critiques of the VLA's failed trajectories. The failures and critiques serve as privileged information for a teacher, whose corrective behavior is distilled into a student requiring no additional inputs at deployment. A privileged information bottleneck facilitates effective knowledge transfer, and the improved student becomes the basis for the next cycle of failure mining, critique, and self-distillation. CritiqueWheel achieves state-of-the-art rater feedback score on WOD-E2E and improves NAVSIM planning across multiple VLA backbones, with cumulative gains over successive cycles.
+              </p>
+            </td>
+          </tr>
+
 
 		  <tr>
             <td style="padding:20px;width:30%;vertical-align:middle">
