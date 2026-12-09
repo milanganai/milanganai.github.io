@@ -94,6 +94,16 @@ heading {
   font-size: 22px;
 }
 
+subheading {
+  display: block;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #444;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e6e6e6;
+}
+
 papertitle {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 14px;
@@ -349,6 +359,27 @@ span.highlight {
 }
 @keyframes cw-spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .cw-loop { animation: none; } }
+
+/* GUAVA card: reuses .cw-* layout with a guava green/pink palette */
+.gv-card {
+  border-color: #e9c3cf;
+  box-shadow: 0 4px 16px rgba(224, 80, 122, .10);
+}
+.gv-card::before { background: linear-gradient(90deg, #7fa33a, #e0507a); }
+.gv-card .cw-head .m { background-image: linear-gradient(90deg, #6f9a2f, #e0507a); }
+.gv-card .cw-stage {
+  background: #f6f9ef;
+  border-top-color: #edf1e2;
+  border-bottom-color: #edf1e2;
+}
+.gv-foot { flex-wrap: wrap; white-space: normal; gap: 3px; }
+.gv-chip {
+  padding: 1px 5px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+.gv-chip:nth-child(odd) { background: rgba(127, 163, 58, .16); color: #5a7d1f; }
+.gv-chip:nth-child(even) { background: rgba(224, 80, 122, .13); color: #c03a63; }
 
 /* -------------------------------------------------------------------------- */
 /* Conference / venue badges */
