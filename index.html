@@ -64,7 +64,8 @@
               <br>
               <b>Milan Ganai</b>, <a href="https://bebark.github.io/">Brett Barkley</a>, <a href="https://www.cs.cornell.edu/~katieluo/">Katie Luo</a>, <a href="https://www.linkedin.com/in/dragomiranguelov">Dragomir Anguelov</a>, <a href="https://www.linkedin.com/in/mingxing-tan-2724551b">Mingxing Tan</a>, <a href="https://www.linkedin.com/in/pnikdel">Payam Nikdel</a>, <a href="https://kayburns.github.io/">Kaylee Burns</a>
               <br>
-              <a href="https://arxiv.org/abs/2612.02720">arxiv</a>
+              <a href="https://arxiv.org/abs/2612.02720">arxiv</a> |
+              <a class="icon-link" href="https://waymo.com/research/learning-from-failures-via-privileged-self-distillation-in-vlas-for-autonomous-driving/"><img src="images/waymo_icon.png" alt="" class="link-icon">Waymo Research</a>
 			  <p></p>
               <p>
 			  While expert trajectories provide a target for imitation, they offer limited guidance on how driving VLAs should correct their own failures. Our method, CritiqueWheel, enables driving VLAs to learn from their mistakes through iterative cycles of critique-driven self-improvement. In each cycle, a VLM critic generates ground-truth-informed textual critiques of the VLA's failed trajectories. The failures and critiques serve as privileged information for a teacher, whose corrective behavior is distilled into a student requiring no additional inputs at deployment. A privileged information bottleneck facilitates effective knowledge transfer, and the improved student becomes the basis for the next cycle of failure mining, critique, and self-distillation. CritiqueWheel achieves state-of-the-art rater feedback score on WOD-E2E and improves NAVSIM planning across multiple VLA backbones, with cumulative gains over successive cycles.
@@ -160,7 +161,7 @@
               <a href="https://github.com/rnb-encore">code</a> |
               <a href="https://huggingface.co/collections/stanfordasl/rnb-encore">models</a> |
 			  <a href="https://milanganai.github.io/rnb-encore/">website</a> |
-			  <a href="https://ai.stanford.edu/blog/rnb-encore/">SAIL blog</a>
+			  <a href="https://ai.stanford.edu/blog/rnb-encore/"><img src="images/sail_icon.png" alt="" class="link-icon">SAIL blog</a>
 			  <p></p>
               <p>
 			  Embodied Chain-of-Thought (CoT) reasoning has enhanced Vision-Language-Action (VLA) models, but rigid templates over reasoning primitives (objects, plans, affordances) force policies to process irrelevant information that distracts from action-prediction signals. We introduce R&amp;B-EnCoRe, which treats reasoning as a latent variable within importance-weighted variational inference, enabling models to bootstrap embodiment-specific reasoning from internet-scale knowledge through self-supervised refinement — without external rewards, verifiers, or human annotation. Validated across manipulation, legged navigation, and autonomous driving with various VLA architectures with 1B, 4B, 7B, and 30B parameters.

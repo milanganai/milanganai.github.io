@@ -104,6 +104,13 @@ subheading {
   border-bottom: 1px solid #e6e6e6;
 }
 
+.link-icon {
+  height: 0.8em;
+  width: auto;
+  vertical-align: -0.05em;
+  margin-right: 3px;
+}
+
 papertitle {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 14px;
