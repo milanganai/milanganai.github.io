@@ -49,6 +49,34 @@
 
 		  <tr>
             <td style="padding:20px;width:30%;vertical-align:middle">
+			<div class="cw-card sh-card">
+              <div class="cw-head"><span class="m">Safety Handshakes</span></div>
+              <div class="cw-stage sh-stage"><img src="images/safety_handshakes_hero.png" alt="Safety Handshakes overview"><video class="sh-hover-vid" src="images/safety_handshakes_recovery.mp4" muted loop playsinline preload="none" aria-label="Safety Handshakes protocol: failure and recovery"></video></div>
+              <div class="cw-foot">
+                <span class="cw-step">&darr; obligations</span><span class="sh-shake">&#129309;</span><span class="cw-step">evidence &uarr;</span>
+              </div>
+            </div>
+			</td>
+            <td style="padding:20px;width:70%;vertical-align:top">
+              <a href="https://safety-handshakes.github.io/">
+			  			<papertitle>Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems</papertitle>
+			  </a>
+              <br>
+              <b>Milan Ganai</b><sup>&#9960;</sup>, <a href="https://jadee-dao.github.io/">Jadelynn Dao</a><sup>&#9960;</sup>, <a href="https://github.com/FinleyHolt">Finley R. Holt</a>, <a href="https://profiles.stanford.edu/av-verma">Anushka Verma</a>, <a href="https://stanfordasl.github.io/team/john-alora/">John Irvin Alora</a>, <a href="https://stanford.edu/~rezab/">Reza Bosagh Zadeh</a>, <a href="https://engineering.stanford.edu/people/clark-barrett">Clark Barrett</a>, <a href="https://web.stanford.edu/~pavone/">Marco Pavone</a>
+              <br>
+              <a href="https://arxiv.org/abs/2612.27056">arxiv</a> |
+			  <a href="https://safety-handshakes.github.io/">website</a>
+			  <p></p>
+              <p>
+			  As agentic embodied systems grow in capability, safety decisions span heterogeneous layers of autonomy: conventional safety mechanisms offer physical guarantees but miss context-dependent hazards, while agentic reasoning is semantically flexible but lacks timing and physical guarantees. Safety Handshakes pairs an agentic autonomy stack with a parallel hierarchy of safety guardians that coordinate through executable assume&ndash;guarantee protocols, refining semantic safety obligations into physically enforceable constraints downward while propagating assumption failures and enforcement feedback upward to guide recovery. Across over 10,000 simulated episodes and physical experiments spanning robotic manipulation, multirotor autonomy, and crewed aviation, coordinated assurance reduces safety violations by an order of magnitude compared with independently operating guardians.
+              </p>
+              <p><sup>&#9960;</sup>equal contribution</p>
+            </td>
+          </tr>
+
+
+		  <tr>
+            <td style="padding:20px;width:30%;vertical-align:middle">
 			<div class="cw-card">
               <div class="cw-head"><span class="m">CritiqueWheel</span></div>
               <div class="cw-stage"><img src="images/critiquewheel_hero.svg" alt="CritiqueWheel overview"></div>
@@ -455,6 +483,19 @@
     if(document.readyState==="loading") document.addEventListener("DOMContentLoaded", init); else init();
   })();
   </script>
+<script>
+  // Safety Handshakes card: play the failure + recovery protocol clip on hover.
+  document.querySelectorAll('.sh-card').forEach(function (card) {
+    var vid = card.querySelector('.sh-hover-vid');
+    if (!vid) return;
+    card.addEventListener('mouseenter', function () {
+      vid.currentTime = 0;
+      var p = vid.play();
+      if (p && p.catch) p.catch(function () {});
+    });
+    card.addEventListener('mouseleave', function () { vid.pause(); });
+  });
+</script>
 </body>
 
 </html>
