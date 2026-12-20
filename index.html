@@ -47,11 +47,11 @@
 
 		  <tr><td colspan="2" style="padding:12px 20px 0"><subheading>Recent Works</subheading></td></tr>
 
-		  <tr>
+		  <tr class="pub">
             <td style="padding:20px;width:30%;vertical-align:middle">
 			<div class="cw-card sh-card">
               <div class="cw-head"><span class="m">Safety Handshakes</span></div>
-              <div class="cw-stage sh-stage"><img src="images/safety_handshakes_hero.png" alt="Safety Handshakes overview"><video class="sh-hover-vid" src="images/safety_handshakes_recovery.mp4" muted loop playsinline preload="none" aria-label="Safety Handshakes protocol: failure and recovery"></video></div>
+              <div class="cw-stage sh-stage"><img src="images/safety_handshakes_hero.png" alt="Safety Handshakes overview"><video class="sh-hover-vid hover-vid" src="images/safety_handshakes_recovery.mp4" muted loop playsinline preload="none" aria-label="Safety Handshakes protocol: failure and recovery"></video></div>
               <div class="cw-foot">
                 <span class="cw-step">&darr; obligations</span><span class="sh-shake">&#129309;</span><span class="cw-step">evidence &uarr;</span>
               </div>
@@ -75,7 +75,7 @@
           </tr>
 
 
-		  <tr>
+		  <tr class="pub">
             <td style="padding:20px;width:30%;vertical-align:middle">
 			<div class="cw-card">
               <div class="cw-head"><span class="m">CritiqueWheel</span></div>
@@ -102,7 +102,7 @@
           </tr>
 
 
-		  <tr>
+		  <tr class="pub">
             <td style="padding:20px;width:30%;vertical-align:middle">
 			<div class="cw-card gv-card">
               <div class="cw-head"><span class="m">GUAVA</span></div>
@@ -130,7 +130,7 @@
 
 		  <tr><td colspan="2" style="padding:28px 20px 0"><subheading>Select Publications</subheading></td></tr>
 
-		  <tr>
+		  <tr class="pub">
             <td style="padding:20px;width:30%;vertical-align:middle">
 			<div class="ttc-compare">
               <div class="ttc-col is-direct" data-steps='[{"si":"put the yellow banana in the white bin","mode":"base","lat":1026,"t0":0,"t1":12.0},{"si":"put the green lime in the white bin","mode":"think","lat":19039,"t0":12.0,"t1":32.0},{"si":"put the red strawberry in the white bin","mode":"base","lat":477,"t0":32.0,"t1":40.1}]'>
@@ -170,7 +170,7 @@
           </tr>
 
 
-		  <tr>
+		  <tr class="pub">
             <td style="padding:20px;width:30%;vertical-align:middle">
 			<div class="one">
               <img src="images/rnb-encore_herofig.jpg" width="200">
@@ -199,7 +199,7 @@
           </tr>
 
 
-		  <tr>
+		  <tr class="pub">
             <td style="padding:20px;width:30%;vertical-align:middle">
 			<div class="one">
               <video width="150" src="images/fortress_drone.mp4" type="video/mp4" muted autoplay loop></video>
@@ -225,7 +225,7 @@
           </tr>	
 
 
-		 <tr>
+		 <tr class="pub">
 		  <td style="padding:20px;width:30%;vertical-align:middle">
 			<div class="one">
 			  <img src="images/HJR_RL_Survey_Collage.png" width="200">
@@ -244,12 +244,12 @@
 			<a href="https://ieeexplore.ieee.org/document/10645063">IEEE (Open Access)</a> 
 			<p></p>
 			<p>
-			A journal publication surveying the recent literature on scalable Hamilton-Jacobi reachability estimation in reinforcement learning to provide a foundational basis for research into reliability in high-dimensional systems. We review how this technique has been employed to solve challenging tasks like those with dynamic obstacles and lidar-based or RGB image-based observations.
+			Survey of the recent literature on scalable Hamilton-Jacobi reachability estimation in reinforcement learning to provide a foundational basis for research into reliability in high-dimensional systems. We review how this technique has been employed to solve challenging tasks like those with dynamic obstacles and lidar-based or RGB image-based observations.
 			</p>
 		  </td>
 		</tr>
 
-            <tr onmouseout="respo_stop()" onmouseover="respo_start()">
+            <tr class="pub">
             <td style="padding:20px;width:30%;vertical-align:middle">
               <div class="one">
                 <div class="two" id='respo_image'><video  width="200" height="200" playsinline muted autoplay loop>
@@ -284,13 +284,13 @@
               <a href="NeurIPS2023/index.html">website</a>
               <p></p>
               <p>
-              Hamilton-Jacobi reachability estimation for model-free safe RL in deterministic and stochastic environments with safety guarantees and convergence analysis. Tasks include lidar-based observations, dynamic obstacles, and multiple hard and soft constraints.
+              RESPO learns a Hamilton-Jacobi reachability estimation function that captures the likelihood of reaching a safety violation, and uses it to continually expand its estimate of the feasible region: the states from which there exists a way to remain safe forever. As training proceeds, the predicted feasible set converges to that of the safest possible policy. Within it, the agent maximizes reward with persistent safety; outside it, the agent is provably guaranteed to re-enter the feasible set whenever possible with the fewest cumulative violations. We prove our algorithms almost surely converge to locally optimal policies in both deterministic and stochastic environments, and outperform state-of-the-art baselines across Safety Gym, PyBullet, and MuJoCo.
               </p>
             </td>
           </tr>
 
 
-          <tr>
+          <tr class="pub">
           <td style="padding:20px;width:30%;vertical-align:middle">
             <div class="one">
               <img src="images/LSOLLPM_small.png" width="200">
@@ -315,7 +315,7 @@
           </td>
         </tr>
 
-        <tr>
+        <tr class="pub">
         <td style="padding:20px;width:30%;vertical-align:middle">
           <div class="one">
             <img src="images/TIXORL_small.png" width="200">
@@ -341,7 +341,7 @@
       </tr>
 
 
-      <tr>
+      <tr class="pub">
       <td style="padding:20px;width:30%;vertical-align:middle">
         <div class="one">
           <img src="images/Merged_Tracks.png" width="200">
@@ -484,17 +484,39 @@
   })();
   </script>
 <script>
-  // Safety Handshakes card: play the failure + recovery protocol clip on hover.
-  document.querySelectorAll('.sh-card').forEach(function (card) {
-    var vid = card.querySelector('.sh-hover-vid');
-    if (!vid) return;
-    card.addEventListener('mouseenter', function () {
-      vid.currentTime = 0;
-      var p = vid.play();
-      if (p && p.catch) p.catch(function () {});
-    });
-    card.addEventListener('mouseleave', function () { vid.pause(); });
-  });
+  // Pop out a paper entry whenever the pointer is anywhere in that row's horizontal band
+  // (including the empty page margins beside it), and play its hover clip if it has one.
+  (function () {
+    var rows = Array.prototype.slice.call(document.querySelectorAll('tr.pub'));
+    var active = null;
+    function setActive(row) {
+      if (row === active) return;
+      if (active) {
+        active.classList.remove('is-hover');
+        active.querySelectorAll('.hover-vid').forEach(function (v) { v.pause(); });
+      }
+      active = row;
+      if (row) {
+        row.classList.add('is-hover');
+        row.querySelectorAll('.hover-vid').forEach(function (v) {
+          v.currentTime = 0;
+          var p = v.play();
+          if (p && p.catch) p.catch(function () {});
+        });
+      }
+    }
+    function rowAt(y) {
+      for (var i = 0; i < rows.length; i++) {
+        var r = rows[i].getBoundingClientRect();
+        if (y >= r.top && y < r.bottom) return rows[i];
+      }
+      return null;
+    }
+    var lastY = null;
+    document.addEventListener('mousemove', function (e) { lastY = e.clientY; setActive(rowAt(lastY)); });
+    window.addEventListener('scroll', function () { if (lastY !== null) setActive(rowAt(lastY)); }, { passive: true });
+    document.documentElement.addEventListener('mouseleave', function () { lastY = null; setActive(null); });
+  })();
 </script>
 </body>
 

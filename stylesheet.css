@@ -64,13 +64,13 @@
 }
 
 a {
-  color: #1772d0;
+  color: #8c1d3a;
   text-decoration: none;
 }
 
 a:focus,
 a:hover {
-  color: #f09228;
+  color: #c2405f;
   text-decoration: none;
 }
 
@@ -109,6 +109,24 @@ subheading {
   width: auto;
   vertical-align: -0.05em;
   margin-right: 3px;
+}
+
+/* Paper rows lift slightly with a soft shadow when hovering anywhere in the row.
+   Styled on the cells (not the <tr>) so it works in every browser; clip-path hides
+   the shadow along the seam between the two cells so they read as one card. */
+tr.pub > td {
+  position: relative;
+  transition: box-shadow .25s ease, transform .25s ease, background-color .25s ease;
+}
+tr.pub > td:first-child { border-radius: 14px 0 0 14px; clip-path: inset(-40px 0 -40px -40px); }
+tr.pub > td:last-child { border-radius: 0 14px 14px 0; clip-path: inset(-40px -40px -40px 0); }
+tr.pub.is-hover > td {
+  background-color: #fff;
+  box-shadow: 0 6px 18px rgba(20, 30, 60, .13), 0 1px 3px rgba(20, 30, 60, .06);
+  transform: translateY(-2px);
+}
+@media (prefers-reduced-motion: reduce) {
+  tr.pub > td, tr.pub.is-hover > td { transition: none; transform: none; }
 }
 
 papertitle {
@@ -414,7 +432,8 @@ span.highlight {
   transition: opacity .25s ease;
   pointer-events: none;
 }
-.sh-card:hover .sh-hover-vid { opacity: 1; }
+tr.pub.is-hover .sh-hover-vid { opacity: 1; }
+tr.pub.is-hover #respo_image { opacity: 1 !important; }
 .sh-shake { font-size: .8rem; line-height: 1; margin: 0 3px; }
 
 /* -------------------------------------------------------------------------- */
