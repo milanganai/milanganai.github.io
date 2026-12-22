@@ -16,7 +16,7 @@
       <td style="padding:0px">
 
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
+            <tr class="band" style="padding:0px">
               <td style="padding:2.5%;width:70%;vertical-align:middle">
                 <p style="text-align:center">
                   <name>Milan Ganai</name>
@@ -371,10 +371,12 @@
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
               <br>
               <br>
+          <tr class="band"><td style="padding:0">
 			<heading style="padding:20px">Academic Services</heading>
             <p style="padding:20px">
 			  	Conference Reviewer: ICRA 2023, L4DC 2024, ICML (2024, 2025), AAAI (2025, 2026), ICLR 2025, CoRL (2025, 2026), NeurIPS (2025, 2026), IJCAR 2026
               </p>
+          </td></tr>
         </tbody></table>
 
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
@@ -484,10 +486,11 @@
   })();
   </script>
 <script>
-  // Pop out a paper entry whenever the pointer is anywhere in that row's horizontal band
+  // Highlight the section (intro, paper entry, services) whose horizontal band holds the pointer;
+  // paper entries also pop out. Pointer anywhere in the band counts
   // (including the empty page margins beside it), and play its hover clip if it has one.
   (function () {
-    var rows = Array.prototype.slice.call(document.querySelectorAll('tr.pub'));
+    var rows = Array.prototype.slice.call(document.querySelectorAll('tr.pub, .band'));
     var active = null;
     function setActive(row) {
       if (row === active) return;

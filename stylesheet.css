@@ -70,7 +70,7 @@ a {
 
 a:focus,
 a:hover {
-  color: #c2405f;
+  color: #FFC917;
   text-decoration: none;
 }
 
@@ -128,6 +128,14 @@ tr.pub.is-hover > td {
 @media (prefers-reduced-motion: reduce) {
   tr.pub > td, tr.pub.is-hover > td { transition: none; transform: none; }
 }
+
+/* Section under the pointer: its links turn gold; the hovered link turns bright gold */
+.band.is-hover a,
+tr.pub.is-hover a { color: #CD8417; transition: color .2s ease; }
+.band.is-hover a:hover,
+.band.is-hover a:focus,
+tr.pub.is-hover a:hover,
+tr.pub.is-hover a:focus { color: #FFC917; }
 
 papertitle {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
