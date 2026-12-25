@@ -62,7 +62,7 @@
 			  			<papertitle>Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems</papertitle>
 			  </a>
               <br>
-              <b>Milan Ganai</b><sup>&#9960;</sup>, <a href="https://jadee-dao.github.io/">Jadelynn Dao</a><sup>&#9960;</sup>, <a href="https://github.com/FinleyHolt">Finley R. Holt</a>, <a href="https://profiles.stanford.edu/av-verma">Anushka Verma</a>, <a href="https://stanfordasl.github.io/team/john-alora/">John Irvin Alora</a>, <a href="https://stanford.edu/~rezab/">Reza Bosagh Zadeh</a>, <a href="https://engineering.stanford.edu/people/clark-barrett">Clark Barrett</a>, <a href="https://web.stanford.edu/~pavone/">Marco Pavone</a>
+              <b>Milan Ganai</b><span class="eq-shield" aria-label="equal contribution"></span>, <a href="https://jadee-dao.github.io/">Jadelynn Dao</a><span class="eq-shield" aria-label="equal contribution"></span>, <a href="https://github.com/FinleyHolt">Finley R. Holt</a>, <a href="https://profiles.stanford.edu/av-verma">Anushka Verma</a>, <a href="https://stanfordasl.github.io/team/john-alora/">John Irvin Alora</a>, <a href="https://stanford.edu/~rezab/">Reza Bosagh Zadeh</a>, <a href="https://engineering.stanford.edu/people/clark-barrett">Clark Barrett</a>, <a href="https://web.stanford.edu/~pavone/">Marco Pavone</a>
               <br>
               <a href="https://arxiv.org/abs/2612.27056">arxiv</a> |
 			  <a href="https://safety-handshakes.github.io/">website</a>
@@ -70,7 +70,34 @@
               <p>
 			  As agentic embodied systems grow in capability, safety decisions span heterogeneous layers of autonomy: conventional safety mechanisms offer physical guarantees but miss context-dependent hazards, while agentic reasoning is semantically flexible but lacks timing and physical guarantees. Safety Handshakes pairs an agentic autonomy stack with a parallel hierarchy of safety guardians that coordinate through executable assume&ndash;guarantee protocols, refining semantic safety obligations into physically enforceable constraints downward while propagating assumption failures and enforcement feedback upward to guide recovery. Across over 10,000 simulated episodes and physical experiments spanning robotic manipulation, multirotor autonomy, and crewed aviation, coordinated assurance reduces safety violations by an order of magnitude compared with independently operating guardians.
               </p>
-              <p><sup>&#9960;</sup>equal contribution</p>
+              <p><span class="eq-shield" aria-label="equal contribution"></span>equal contribution</p>
+            </td>
+          </tr>
+
+
+		  <tr class="pub">
+            <td style="padding:20px;width:30%;vertical-align:middle">
+			<div class="cw-card aj-card">
+              <div class="cw-head"><span class="m">Acclimation</span></div>
+              <div class="cw-stage swap-stage"><img src="images/average_joe_rooms.jpg" alt="Robots with different roles acclimating to six rooms"><img class="hover-img" src="images/average_joe_robots.jpg" alt="Franka DROID and GALAXEA R1 Pro robots" loading="lazy"></div>
+              <div class="cw-foot">
+                <span class="cw-step">role</span><span class="cw-arr">&rarr;</span><span class="cw-step">explore</span><span class="cw-arr">&rarr;</span><span class="cw-step">consolidate</span><span class="cw-arr">&rarr;</span><span class="cw-step">specialize</span>
+              </div>
+            </div>
+			</td>
+            <td style="padding:20px;width:70%;vertical-align:top">
+              <a href="https://arxiv.org/abs/2612.38641">
+			  			<papertitle>Not Your Average Joe: Role-Guided Robot Acclimation at Deployment</papertitle>
+			  </a>
+              <br>
+              <a href="https://jadee-dao.github.io/">Jadelynn Dao</a><span class="eq-dot"></span>, <b>Milan Ganai</b><span class="eq-dot"></span>, <a href="https://www.linkedin.com/in/yasmina-abukhadra-8168a622a/">Yasmina Abukhadra</a>, <a href="https://mozhgan91.github.io/">Mozhgan Nasr Azadani</a>, <a href="https://engineering.stanford.edu/people/clark-barrett">Clark Barrett</a>, <a href="https://jiajunwu.com/">Jiajun Wu</a>, <a href="https://web.stanford.edu/~pavone/">Marco Pavone</a>
+              <br>
+              <a href="https://arxiv.org/abs/2612.38641">arxiv</a>
+			  <p></p>
+              <p>
+			  Generalist robot policies transfer skills across environments, but effective deployment requires site-specific knowledge, like where things are kept, that can only be gained by physically exploring the site. Rather than spending a limited budget on task-agnostic coverage, we propose <em>acclimation</em>: pre-task exploration conditioned on coarse knowledge of the decisions the robot will face. Even the robot's role suffices: a foundation model turns it into a prior over the objects future tasks will involve, and a value-of-information objective decides which places to inspect and which experiences to retain to specialize the embodied planner. Across ~440,000 simulated task evaluations and 255 real-world trials on a Franka DROID arm and a GALAXEA R1 Pro, role-guided acclimation nearly triples task success over coverage-based exploration under tight budgets, approaching exploration that knows the future tasks.
+              </p>
+              <p><span class="eq-dot"></span>equal contribution</p>
             </td>
           </tr>
 

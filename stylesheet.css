@@ -433,8 +433,61 @@ span.highlight {
   pointer-events: none;
 }
 tr.pub.is-hover .sh-hover-vid { opacity: 1; }
+/* Generic hover image swap inside a card stage */
+.swap-stage { position: relative; }
+.swap-stage .hover-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #fff;
+  opacity: 0;
+  transition: opacity .3s ease;
+  pointer-events: none;
+}
+tr.pub.is-hover .swap-stage .hover-img { opacity: 1; }
 tr.pub.is-hover #respo_image { opacity: 1 !important; }
 .sh-shake { font-size: .8rem; line-height: 1; margin: 0 3px; }
+
+/* Not Your Average Joe card: reuses .cw-* layout with an orange palette */
+.aj-card {
+  border-color: #f6cfa6;
+  box-shadow: 0 4px 16px rgba(234, 118, 20, .12);
+}
+.aj-card::before { background: linear-gradient(90deg, #ffb347, #f07a1a, #d9541e); }
+.aj-card .cw-head .m { background-image: linear-gradient(90deg, #f0901a, #d9541e); }
+.aj-card .cw-stage {
+  background: #fff;
+  border-top-color: #fbe9d6;
+  border-bottom-color: #fbe9d6;
+}
+.aj-card .cw-step { background: rgba(255, 179, 71, .22); color: #b25b00; }
+.aj-card .cw-step:nth-of-type(3) { background: rgba(245, 140, 40, .18); color: #ad4f00; }
+.aj-card .cw-step:nth-of-type(5) { background: rgba(240, 122, 26, .16); color: #a54500; }
+.aj-card .cw-step:nth-of-type(7) { background: rgba(217, 84, 30, .14); color: #9c3a12; }
+
+/* Equal-contribution shield (Safety Handshakes) */
+.eq-shield {
+  display: inline-block;
+  width: .72em;
+  height: .84em;
+  margin: 0 1px 0 2px;
+  vertical-align: .38em;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2028%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220.6%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%236E9CF7%22/%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%233A78F2%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232B3BC4%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath%20d%3D%22M12%201.2c3.4%201.9%206.6%202.7%2010%202.8v9.2c0%206.3-4.2%2010.9-10%2013.6C6.2%2024.1%202%2019.5%202%2013.2V4c3.4-.1%206.6-.9%2010-2.8z%22%20fill%3D%22url%28%23g%29%22/%3E%3Cpath%20d%3D%22M12%203.4c2.8%201.4%205.4%202.1%208%202.3v7.5c0%205-3.2%208.8-8%2011.2%22%20fill%3D%22%23fff%22%20opacity%3D%22.14%22/%3E%3Cpath%20d%3D%22M10.6%207.5h2.8v4.6h4.4v2.8h-4.4v6.2h-2.8v-6.2H6.2v-2.8h4.4z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E") center / contain no-repeat;
+  filter: drop-shadow(0 .5px .6px rgba(43, 59, 196, .35));
+}
+
+/* Equal-contribution blob dot */
+.eq-dot {
+  display: inline-block;
+  width: .42em;
+  height: .42em;
+  margin: 0 1px 0 2px;
+  border-radius: 50%;
+  background: #f07a1a;
+  vertical-align: .55em;
+}
 
 /* -------------------------------------------------------------------------- */
 /* Conference / venue badges */
